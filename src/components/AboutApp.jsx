@@ -6,6 +6,7 @@ const creatorImages = [
   "/home-images/SongwritersBeatmakers.png",
 ];
 
+
 export default function AboutApp({ content }) {
   return (
     <section
